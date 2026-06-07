@@ -1,25 +1,47 @@
-## M Shiroi
+## Hi, I'm Maho 👋
 
-Senior Engineer / Tech Lead — 15+ years in backend systems
+Senior Engineer / Tech Lead with 16 years in backend systems.  
+Based in Nagoya, Japan — open to relocation to Calgary 🇨🇦
 
-**Specialties**
-- Full-stack Backend Engineering (Rails, Java, C#, etc)
-- Data Architecture & Persistence (Oracle, MySQL, Redis)
-- Enterprise Systems Integration (Salesforce, ERP)
+---
 
-📍 Aichi, Japan · open to Calgary 🇨🇦
+### What I do
 
-<!--
-**m-shiroi/m-shiroi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- **Backend Engineering** — Rails, Java, C#.NET
+- **Data Architecture** — Oracle, MySQL, Redis
+- **Enterprise Integration** — Salesforce, ERP systems
+- **Team Leadership** — Tech lead across SIer and web development firms
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I've built for my team recently
+
+- AI code review (Claude) integrated into GitHub Actions CI pipeline
+- Automated spec documentation sync to esa (documentation platform) via one-click workflow
+- CI failure notifications to Slack via GitHub Actions
+
+---
+
+### Tech stack
+
+**Languages** · Ruby, Java, C#  
+**Databases** · Oracle, MySQL, Redis  
+**Cloud** · AWS (SAA certified)  
+**CI/CD** · GitHub Actions  
+**AI Integration** · Claude API  
+**Tools** · Salesforce, Docker  
+
+---
+
+### Background
+
+16 years across a mid-size IT consulting firm (500+ employees)
+and a web development agency.  
+5 years fully remote — have reached the limits of remote-only work
+in terms of cross-organizational influence.  
+Looking for in-person or hybrid environment where I can drive
+technical direction across teams.  
+Also motivated by life near the Rockies.
+
+📍 Nagoya, Japan → Calgary, AB  
+💬 Open to hybrid / in-office roles in Calgary area
