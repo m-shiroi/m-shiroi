@@ -3,11 +3,11 @@
 Senior Engineer / Tech Lead — 15+ years in backend systems
 
 **Specialties**
-- Full-stack Backend Engineering (Rails, Java, C#)
+- Full-stack Backend Engineering (Rails, Java, C#, etc)
 - Data Architecture & Persistence (Oracle, MySQL, Redis)
 - Enterprise Systems Integration (Salesforce, ERP)
 
-📍 Aichi, Japan · Open to relocation
+📍 Aichi, Japan · open to Calgary 🇨🇦
 
 <!--
 **m-shiroi/m-shiroi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
